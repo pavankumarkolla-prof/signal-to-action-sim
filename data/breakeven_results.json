@@ -1,0 +1,21 @@
+{
+  "reduction_pct": 62.7,
+  "shares": {
+    "L": 0.15,
+    "M": 0.5,
+    "C": 0.2,
+    "G": 0.15
+  },
+  "breakeven_with_ai": 2.84,
+  "breakeven_without_ai": 2.0,
+  "ai_lever_widening": 0.84,
+  "us_china_band": [
+    2.1,
+    2.5
+  ],
+  "breakeven_band_over_shares": [
+    2.29,
+    3.38
+  ],
+  "interpretation": "Reshoring is cost-favorable in the lower part of the 2.1-2.5x band; sensitive to CoTS-share assumptions at the high end"
+}

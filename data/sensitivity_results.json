@@ -1,0 +1,70 @@
+{
+  "method": "One-at-a-time +/-25% perturbation of full-stack modifiers",
+  "replications": 50,
+  "perturbation": 0.25,
+  "baseline_cots": 153.79,
+  "full_stack_cots": 56.96,
+  "nominal_reduction_pct": 63.0,
+  "reduction_range_pct": [
+    59.0,
+    67.0
+  ],
+  "rows": [
+    {
+      "parameter": "mtbf_multiplier",
+      "label": "PdM MTBF gain",
+      "nominal_value": 1.71,
+      "reduction_minus25": 62.2,
+      "reduction_nominal": 63.0,
+      "reduction_plus25": 63.6
+    },
+    {
+      "parameter": "mttr_multiplier",
+      "label": "MTTR reduction",
+      "nominal_value": 0.5,
+      "reduction_minus25": 63.1,
+      "reduction_nominal": 63.0,
+      "reduction_plus25": 62.8
+    },
+    {
+      "parameter": "defect_rate_multiplier",
+      "label": "Defect-rate reduction",
+      "nominal_value": 0.37,
+      "reduction_minus25": 66.3,
+      "reduction_nominal": 63.0,
+      "reduction_plus25": 59.6
+    },
+    {
+      "parameter": "ttr_multiplier",
+      "label": "Service TTR reduction",
+      "nominal_value": 0.52,
+      "reduction_minus25": 65.3,
+      "reduction_nominal": 63.0,
+      "reduction_plus25": 60.9
+    },
+    {
+      "parameter": "ftfr_base",
+      "label": "First-time-fix rate",
+      "nominal_value": 0.81,
+      "reduction_minus25": 61.7,
+      "reduction_nominal": 63.0,
+      "reduction_plus25": 64.2
+    },
+    {
+      "parameter": "pdm_detection_rate",
+      "label": "PdM detection rate",
+      "nominal_value": 0.82,
+      "reduction_minus25": 62.3,
+      "reduction_nominal": 63.0,
+      "reduction_plus25": 63.4
+    },
+    {
+      "parameter": "vision_detection_rate",
+      "label": "Vision detection rate",
+      "nominal_value": 0.7,
+      "reduction_minus25": 59.0,
+      "reduction_nominal": 63.0,
+      "reduction_plus25": 67.0
+    }
+  ]
+}

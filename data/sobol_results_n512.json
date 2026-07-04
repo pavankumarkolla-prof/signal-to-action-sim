@@ -1,0 +1,43 @@
+{
+  "method": "Sobol variance-based decomposition (Saltelli sampling, first + total order)",
+  "N": 512,
+  "total_runs": 2560,
+  "wall_time_s": 853.4,
+  "parameters": [
+    "x_pdm",
+    "x_qc",
+    "x_crm"
+  ],
+  "first_order": {
+    "x_pdm": {
+      "S": 0.06644071716525535,
+      "S_conf": 0.03599868365208833
+    },
+    "x_qc": {
+      "S": 0.8894431587859949,
+      "S_conf": 0.0953958031734785
+    },
+    "x_crm": {
+      "S": 0.0499568477071481,
+      "S_conf": 0.03186513590235915
+    }
+  },
+  "total_effect": {
+    "x_pdm": {
+      "ST": 0.08434967388385795,
+      "ST_conf": 0.010839434805303137
+    },
+    "x_qc": {
+      "ST": 0.8952472351324685,
+      "ST_conf": 0.08530645613621843
+    },
+    "x_crm": {
+      "ST": 0.0743114660440117,
+      "ST_conf": 0.009724930262080341
+    }
+  },
+  "first_order_sum": 1.0058407236583984,
+  "interaction_share": 0.0,
+  "Y_mean": 98.48446056874229,
+  "Y_std": 19.475554268466357
+}
